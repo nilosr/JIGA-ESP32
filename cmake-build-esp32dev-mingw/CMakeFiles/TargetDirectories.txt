@@ -1,0 +1,5 @@
+C:/Projetos/jigaESP/cmake-build-esp32dev-mingw/CMakeFiles/Production.dir
+C:/Projetos/jigaESP/cmake-build-esp32dev-mingw/CMakeFiles/edit_cache.dir
+C:/Projetos/jigaESP/cmake-build-esp32dev-mingw/CMakeFiles/Debug.dir
+C:/Projetos/jigaESP/cmake-build-esp32dev-mingw/CMakeFiles/Z_DUMMY_TARGET.dir
+C:/Projetos/jigaESP/cmake-build-esp32dev-mingw/CMakeFiles/rebuild_cache.dir

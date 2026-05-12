@@ -1,0 +1,64 @@
+Detecting C compiler ABI info failed to compile with the following output:
+Change Dir: C:/Projetos/jigaESP/cmake-build-debug/CMakeFiles/CMakeTmp
+
+Run Build Command(s):nmake /nologo cmTC_0b67f\fast && 	"C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Tools\MSVC\14.28.29910\bin\HostX86\x86\nmake.exe"  -f CMakeFiles\cmTC_0b67f.dir\build.make /nologo -L                  CMakeFiles\cmTC_0b67f.dir\build
+Building C object CMakeFiles/cmTC_0b67f.dir/CMakeCCompilerABI.c.obj
+	C:\PROGRA~2\MICROS~3\2019\COMMUN~1\VC\Tools\MSVC\1428~1.299\bin\Hostx86\x86\cl.exe    -o CMakeFiles\cmTC_0b67f.dir\CMakeCCompilerABI.c.obj -c C:\Users\carlos\AppData\Local\JetBrains\Toolbox\apps\CLion\ch-0\211.7628.27\bin\cmake\win\share\cmake-3.19\Modules\CMakeCCompilerABI.c
+Microsoft (R) C/C++ Optimizing Compiler Versão 19.28.29915 para x86
+Copyright (C) Microsoft Corporation. Todos os direitos reservados.
+
+cl : Linha de comando warning D9035 : opção 'o' foi preterida e será removida em uma versão futura
+CMakeCCompilerABI.c
+Linking C executable cmTC_0b67f
+	C:\PROGRA~2\MICROS~3\2019\COMMUN~1\VC\Tools\MSVC\1428~1.299\bin\Hostx86\x86\cl.exe "CMakeFiles\cmTC_0b67f.dir\CMakeCCompilerABI.c.obj"  -o cmTC_0b67f
+Microsoft (R) C/C++ Optimizing Compiler Versão 19.28.29915 para x86
+Copyright (C) Microsoft Corporation. Todos os direitos reservados.
+
+cl : Linha de comando warning D9035 : opção 'o' foi preterida e será removida em uma versão futura
+Microsoft (R) Incremental Linker Version 14.28.29915.0
+Copyright (C) Microsoft Corporation.  All rights reserved.
+
+/out:CMakeCCompilerABI.c.exe 
+/out:cmTC_0b67f.exe 
+CMakeFiles\cmTC_0b67f.dir\CMakeCCompilerABI.c.obj 
+LINK : fatal error LNK1181: não foi possível abrir o arquivo de entrada 'CMakeFiles\cmTC_0b67f.dir\CMakeCCompilerABI.c.obj'
+NMAKE : fatal error U1077: 'C:\PROGRA~2\MICROS~3\2019\COMMUN~1\VC\Tools\MSVC\1428~1.299\bin\Hostx86\x86\cl.exe' : c¾digo de retorno '0x2'
+Stop.
+NMAKE : fatal error U1077: '"C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Tools\MSVC\14.28.29910\bin\HostX86\x86\nmake.exe"' : c¾digo de retorno '0x2'
+Stop.
+
+
+
+
+Detecting CXX compiler ABI info failed to compile with the following output:
+Change Dir: C:/Projetos/jigaESP/cmake-build-debug/CMakeFiles/CMakeTmp
+
+Run Build Command(s):nmake /nologo cmTC_192a7\fast && 	"C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Tools\MSVC\14.28.29910\bin\HostX86\x86\nmake.exe"  -f CMakeFiles\cmTC_192a7.dir\build.make /nologo -L                  CMakeFiles\cmTC_192a7.dir\build
+Building CXX object CMakeFiles/cmTC_192a7.dir/CMakeCXXCompilerABI.cpp.obj
+	C:\PROGRA~2\MICROS~3\2019\COMMUN~1\VC\Tools\MSVC\1428~1.299\bin\Hostx86\x86\cl.exe    -o CMakeFiles\cmTC_192a7.dir\CMakeCXXCompilerABI.cpp.obj -c C:\Users\carlos\AppData\Local\JetBrains\Toolbox\apps\CLion\ch-0\211.7628.27\bin\cmake\win\share\cmake-3.19\Modules\CMakeCXXCompilerABI.cpp
+Microsoft (R) C/C++ Optimizing Compiler Versão 19.28.29915 para x86
+Copyright (C) Microsoft Corporation. Todos os direitos reservados.
+
+cl : Linha de comando warning D9035 : opção 'o' foi preterida e será removida em uma versão futura
+CMakeCXXCompilerABI.cpp
+Linking CXX executable cmTC_192a7
+	C:\PROGRA~2\MICROS~3\2019\COMMUN~1\VC\Tools\MSVC\1428~1.299\bin\Hostx86\x86\cl.exe "CMakeFiles\cmTC_192a7.dir\CMakeCXXCompilerABI.cpp.obj"  -o cmTC_192a7
+Microsoft (R) C/C++ Optimizing Compiler Versão 19.28.29915 para x86
+Copyright (C) Microsoft Corporation. Todos os direitos reservados.
+
+cl : Linha de comando warning D9035 : opção 'o' foi preterida e será removida em uma versão futura
+Microsoft (R) Incremental Linker Version 14.28.29915.0
+Copyright (C) Microsoft Corporation.  All rights reserved.
+
+/out:CMakeCXXCompilerABI.cpp.exe 
+/out:cmTC_192a7.exe 
+CMakeFiles\cmTC_192a7.dir\CMakeCXXCompilerABI.cpp.obj 
+LINK : fatal error LNK1181: não foi possível abrir o arquivo de entrada 'CMakeFiles\cmTC_192a7.dir\CMakeCXXCompilerABI.cpp.obj'
+NMAKE : fatal error U1077: 'C:\PROGRA~2\MICROS~3\2019\COMMUN~1\VC\Tools\MSVC\1428~1.299\bin\Hostx86\x86\cl.exe' : c¾digo de retorno '0x2'
+Stop.
+NMAKE : fatal error U1077: '"C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Tools\MSVC\14.28.29910\bin\HostX86\x86\nmake.exe"' : c¾digo de retorno '0x2'
+Stop.
+
+
+
+
